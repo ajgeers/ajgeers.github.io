@@ -1,10 +1,10 @@
 [← Back to cookbook](/cookbook)
 
-# Gevulde koeken (Dutch almond cookies)
+## Gevulde koeken (Dutch almond cookies)
 
 Makes 7 cookies
 
-## Ingredients
+### Ingredients
 
 **Almond filling (spijs):**
 - 60 g almond flour
@@ -22,7 +22,7 @@ Makes 7 cookies
 - 7 whole almonds
 - 1 egg, beaten
 
-## Method
+### Method
 1. Make the almond filling by mixing almond flour and fine sugar. Add a small amount of beaten egg to bind the mixture. Refrigerate while you prepare the dough.
 2. Make the dough by combining flour, fine sugar, butter, speculaas spices, and salt. Mix until it comes together.
 3. Assemble the cookies in layers: bottom layer of dough, layer of almond filling, top layer of dough.
@@ -30,5 +30,5 @@ Makes 7 cookies
 5. Brush the cookies with beaten egg.
 6. Bake in a convection oven at 180°C for 15 minutes.
 
-## Source
+### Source
 Family recipe

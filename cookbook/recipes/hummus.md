@@ -1,8 +1,8 @@
 [← Back to cookbook](/cookbook)
 
-# Hummus
+## Hummus
 
-## Ingredients
+### Ingredients
 - 500 g dried chickpeas
 - 1 tsp baking soda
 - 100 g sunflower oil
@@ -11,7 +11,7 @@
 - 2.5 tsp salt
 - 150-200 g ice
 
-## Method
+### Method
 1. Soak the chickpeas for 6 hours
 2. Rinse the chickpeas
 3. Boil the chickpeas down to a mush. About 1 to 2 hours with the lid on and with baking soda to break down skin. Remove any foam that may appear.
@@ -23,5 +23,5 @@
 9. Mix in the lemon juice and salt
 10. Mix in the ice, a few pieces at the time, until you get the texture you want. Keep in mind that after cooling down, the hummus will have a firmer texture.
 
-## Source
+### Source
 [Middle Eats](https://www.youtube.com/watch?v=_1KYLNtXNEs)

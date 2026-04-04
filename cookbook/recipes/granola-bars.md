@@ -1,8 +1,8 @@
 [← Back to cookbook](/cookbook)
 
-# Granola bars
+## Granola bars
 
-## Ingredients
+### Ingredients
 - 220 g dates, pitted (deglet nour or medjool)
 - 84 g maple syrup, agave nectar, or honey if not vegan
 - 64 g creamy salted natural peanut butter or almond butter
@@ -10,7 +10,7 @@
 - 135 g rolled oats (gluten free for GF eaters)
 - optional additions: chocolate chips, dried fruit, nuts, banana chips, vanilla, etc.
 
-## Method
+### Method
 1. Process dates in a food processor until small bits remain (about 1 minute). It should form a "dough" like consistency. (Mine rolled into a ball.)
 2. Optional step: Toast your oats (and almonds if raw) in a 176°C oven for 10-15 minutes or until slightly golden brown. Otherwise, leave them raw - I prefer the toasted flavor.
 3. Place oats, almonds and dates in a large mixing bowl - set aside.
@@ -20,5 +20,5 @@
 7. Cover with parchment or plastic wrap, and let firm up in fridge or freezer for 15-20 minutes.
 8. Remove bars from pan and chop into 10 even bars (or 9 squares). Store in an airtight container for up to a few days. I kept mine in the freezer to keep them extra fresh, but it isn't necessary.
 
-## Source
+### Source
 [Minimalist Baker](http://minimalistbaker.com/healthy-5-ingredient-granola-bars/)

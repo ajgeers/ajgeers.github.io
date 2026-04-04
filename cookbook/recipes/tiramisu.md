@@ -1,8 +1,8 @@
 [← Back to cookbook](/cookbook)
 
-# Tiramisu
+## Tiramisu
 
-## Ingredients
+### Ingredients
 - 300 g ladyfingers
 - 500 g mascarpone
 - 4 medium eggs (about 220 g without shells)
@@ -11,7 +11,7 @@
 - 2 tbsp rum
 - unsweetened cocoa powder
 
-## Method
+### Method
 1. Pasteurize the eggs by putting them in 58 to 60°C water for 5 minutes. This to ensure the raw eggs are safe to eat.
 2. Make the coffee. Add rum and let it cool.
 3. Separate egg whites from yolks.
@@ -24,6 +24,6 @@
 10. Sprinkle cocoa powder on top using a sieve
 11. Refrigerate the tiramisu for at least a few hours before serving
 
-## Source
+### Source
 - [Galbani 'ricetta originale'](https://www.youtube.com/watch?v=XXirNdodlX0&feature=emb_logo)
 - [Recipes from Italy](https://www.recipesfromitaly.com/tiramisu-original-italian-recipe/)

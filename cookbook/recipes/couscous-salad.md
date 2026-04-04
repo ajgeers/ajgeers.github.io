@@ -1,8 +1,8 @@
 [← Back to cookbook](/cookbook)
 
-# Couscous salad
+## Couscous salad
 
-## Ingredients
+### Ingredients
 - 100 g couscous
 - 200 ml hot low salt vegetable stock (from a cube is fine)
 - 2 spring onions
@@ -12,10 +12,10 @@
 - 2 tbsp pesto
 - 2 tbsp toasted pine nuts
 
-## Method
+### Method
 1. Tip couscous into a large bowl and pour over stock. Cover and leave for 10 minutes until fluffy and all the stock has been absorbed.
 2. Meanwhile, slice the onions and pepper and dice the cucumber.
 3. Add these to the couscous, fork through pesto, crumble in feta, then sprinkle over pine nuts to serve.
 
-## Source
+### Source
 [BBC Good Food](http://www.bbcgoodfood.com/recipes/11690/10minute-couscous-salad)

@@ -1,8 +1,8 @@
 [← Back to cookbook](/cookbook)
 
-# Sushi rolls
+## Sushi rolls
 
-## Ingredients
+### Ingredients
 
 **Sushi rice:**
 - Sushi rice
@@ -22,7 +22,7 @@
 - Nori sheets
 - Black sesame seeds
 
-## Method
+### Method
 
 **Sushi rice:**
 1. Wash sushi rice until water no longer gets milky white.
@@ -45,5 +45,5 @@
 6. Place filling on sheet at about two-fifths from you
 7. Roll nori with rice over the filling. Lightly press everything together. Tuck in the 1cm nori edge. Continue rolling till the end.
 
-## Source
+### Source
 Home recipe

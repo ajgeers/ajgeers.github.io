@@ -1,8 +1,8 @@
 [← Back to cookbook](/cookbook)
 
-# Sourdough bread
+## Sourdough bread
 
-## Ingredients
+### Ingredients
 
 - 700 g white bread flour
 - 200 g whole wheat flour
@@ -12,7 +12,7 @@
 - 20 g fine sea salt
 - Mix of 50% rice flour and 50% wheat flour for dusting
 
-## Method
+### Method
 
 - Day 1:
     - Morning:
@@ -51,6 +51,6 @@
     28. After 20 minutes, lower the oven to 230°C and remove the lid
     29. Bake for another 30-40 minutes, or until desired color is achieved
 
-## Source
+### Source
 
 From [NYT Cooking](https://youtu.be/-JRSF-zDgvk), with most of the text copied from a helpful comment.

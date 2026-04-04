@@ -1,3 +1,7 @@
+---
+title: Cookbook
+---
+
 ## Cookbook
 
 ### Mains

@@ -1,3 +1,7 @@
+---
+title: Publications
+---
+
 ### Journal papers
 
 Valen-Sendstad K, Bergersen AW, Shimogonya Y, Goubergrits L, Bruening J, Pallares J, Cito S, Piskin S, Pekkan K, **Geers AJ**, Larrabide L, Rapaka S, Mihalef V, Fu W, Qiao A, Jain K, Roller S, Mardal KA, Kamakoti R, Spirka T, Ashton N, Revell A, Aristokleous N, Houston JG, Tsuji M, Ishida F, Menon PG, Browne LD, Broderick S, Shojima M, Koizumi S, Barbour M, Aliseda A, Morales HG, Lefèvre T, Hodis S, Al-Smadi YM, Tran JS, Marsden AL, Vaippummadhom S, Einstein GA, Brown AG, Debus K, Niizuma K, Rashad S, Sugiyama SI, Owais Khan M, Updegrove AR, Shadden SC, Cornelissen BMW, Majoie CBLM, Berg P, Saalfield S, Kono K, Steinman DA. *Real-world variability in the prediction of intracranial aneurysm wall shear stress: The 2015 International Aneurysm CFD Challenge.* Cardiovascular Engineering and Technology 9(4): 544–564, 2018.<br>

@@ -1,3 +1,7 @@
+---
+title: Personal website
+---
+
 <img class="profile-photo" src="/assets/images/arjan.jpg" height="375" width="250" alt="Arjan among frailejones in the Los Nevados National Natural Park in Colombia" title="Arjan Geers">
 
 I am a Senior Engineering Manager at [Planet](https://www.planet.com).

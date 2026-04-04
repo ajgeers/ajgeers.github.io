@@ -17,7 +17,7 @@
 - 1 cup capers for serving
 - 1 avocado
 
-### Method
+### Instructions
 1. Place the chicken in a large pot, sprinkle with a handful of guascas, and add water. Bring to a boil and cook until tender. Remove chicken, cover with foil, and keep warm.
 2. Add the potatoes to the pot and bring to a boil. Reduce heat, cover, and simmer for about 4 hours. The yellow potatoes should break down into the soup. If needed, mash some against the side of the pot to thicken the broth.
 3. While the potatoes simmer, shred the chicken once cool enough to handle, discarding skin and bones. Return the shredded meat to the pot.

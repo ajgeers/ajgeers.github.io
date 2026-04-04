@@ -11,7 +11,7 @@
 - 2 bouillon cubes
 - parsley
 
-### Method
+### Instructions
 1. Finely chop onion and mince garlic. Cut sweet potato, carrots, and bell pepper in chunks.
 2. Fry onion and garlic. Add sweet potato, carrot and bell pepper. Cook for about 5 minutes.
 3. Add 750ml water and 2 bouillon cubes. Cover with lid and let it simmer for 20 minutes.

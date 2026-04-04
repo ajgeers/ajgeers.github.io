@@ -22,7 +22,7 @@
 - Nori sheets
 - Black sesame seeds
 
-### Method
+### Instructions
 
 #### Sushi rice
 1. Wash sushi rice until water no longer gets milky white.

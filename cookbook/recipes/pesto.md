@@ -10,7 +10,7 @@
 - extra virgin olive oil
 - 1 lemon (optional)
 
-### Method
+### Instructions
 1. Peel the garlic, then pound in a pestle and mortar with a pinch of sea salt.
 2. Pick, roughly chop and add the basil leaves, then bash to a paste (or pulse in a food processor).
 3. Add the pine nuts (very lightly toast first, if you like) to the mixture and pound again, then stir in half the Parmesan.

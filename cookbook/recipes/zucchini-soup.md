@@ -12,7 +12,7 @@
 - yogurt (replacing sour cream)
 - parmesan cheese
 
-### Method
+### Instructions
 1. Cut shallots in half rings. Mince garlic. Cut zucchini in half slices.
 2. Fry onion and garlic in soup pot. Add zucchini and cook for 3-4 minutes.
 3. Grate the lemon skin and add it to the pot. Put the lid on the pot and let it stew for 10 minutes.

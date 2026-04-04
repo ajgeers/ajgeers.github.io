@@ -11,7 +11,7 @@
 - 180 g dark chocolate
 - baking paper
 
-### Method
+### Instructions
 1. Divide yolk and whites, mix up and stir yolks with sugar for about 5 minutes.
 2. Meanwhile, prepare a pot of water on the fire. On the top of the pot place a small saucepan with pieces of chocolate and butter, so that they melt down.
 3. Beat until stiff the white eggs, add to yolks and sugar prepared before, stir well. Add almonds and stir well. Add little by little butter and chocolate melted and stir well.

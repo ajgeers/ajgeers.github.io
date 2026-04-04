@@ -14,7 +14,7 @@
 - 400 ml coconut milk
 - Chopped cilantro
 
-### Method
+### Instructions
 1. Sauté chopped chicken in a Dutch oven.
 2. Add finely chopped yellow onions. Add salt.
 3. Stir in minced garlic, grated ginger, turmeric, cayenne, and garam masala.

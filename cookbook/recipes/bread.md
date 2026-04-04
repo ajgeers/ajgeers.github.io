@@ -12,7 +12,7 @@
 - 20 g fine sea salt
 - Mix of 50% rice flour and 50% wheat flour for dusting
 
-### Method
+### Instructions
 
 - Day 1:
     - Morning:

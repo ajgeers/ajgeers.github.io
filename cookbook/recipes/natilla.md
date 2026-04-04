@@ -12,7 +12,7 @@
 - 1 tbsp butter
 - 200 g panela (unrefined cane sugar)
 
-### Method
+### Instructions
 1. Make a paste with the maizena and a small amount of water.
 2. Boil the milk with the panela and cinnamon sticks.
 3. Pour the maizena paste into the boiling milk. It will thicken, stir well.

@@ -11,7 +11,7 @@
 - 2 bouillon cubes
 - thyme twigs
 
-### Method
+### Instructions
 1. Cut tomatoes in quarters. Cut carrot in chunks. Extract thyme leaves. Finely cut onion and garlic.
 2. Fry garlic, onions, and carrot for about 5 minutes.
 3. Add tomato paste and thyme. Cook for about 2 minutes.

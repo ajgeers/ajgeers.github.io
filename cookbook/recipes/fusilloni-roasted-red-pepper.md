@@ -10,7 +10,7 @@
 - 60 g buffalo mozzarella, roughly torn
 - Handful of rosemary, finely chopped
 
-### Method
+### Instructions
 1. Place the red peppers in a baking tray and lightly drizzle with olive oil. Season with rosemary, salt and pepper. Slowly roast the peppers in a 130°C oven for 2 hours.
 2. Using a hand blender, purée the roasted red peppers and add the yogurt.
 3. Cook the pasta.

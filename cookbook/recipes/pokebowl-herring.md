@@ -16,7 +16,7 @@
 - pickled ginger
 - wasabi
 
-### Method
+### Instructions
 1. Rinse the rice repeatedly until the water runs clear
 2. Cook the rice with 400 ml of water and some salt. Let it cool. Once cooled down, add 50 ml of sushi vinegar to the rice and mix it up.
 3. Toast the sesame seeds in a dry frying pan

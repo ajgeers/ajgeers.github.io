@@ -11,7 +11,7 @@
 - 2 tbsp rum
 - unsweetened cocoa powder
 
-### Method
+### Instructions
 1. Pasteurize the eggs by putting them in 58 to 60°C water for 5 minutes. This to ensure the raw eggs are safe to eat.
 2. Make the coffee. Add rum and let it cool.
 3. Separate egg whites from yolks.

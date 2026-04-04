@@ -12,7 +12,7 @@
 - 0.25 tsp cumin
 - 0.25 tsp cayenne pepper
 
-### Method
+### Instructions
 1. Cut a slit lengthwise in each eggplant and roast in a 230°C oven
 2. Set the eggplants aside to cool down for 10 minutes
 3. Scoop the pulp out on a cutting board and chop it up

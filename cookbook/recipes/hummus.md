@@ -11,7 +11,7 @@
 - 2.5 tsp salt
 - 150-200 g ice
 
-### Method
+### Instructions
 1. Soak the chickpeas for 6 hours
 2. Rinse the chickpeas
 3. Boil the chickpeas down to a mush. About 1 to 2 hours with the lid on and with baking soda to break down skin. Remove any foam that may appear.

@@ -10,7 +10,7 @@
 - 135 g rolled oats (gluten free for GF eaters)
 - optional additions: chocolate chips, dried fruit, nuts, banana chips, vanilla, etc.
 
-### Method
+### Instructions
 1. Process dates in a food processor until small bits remain (about 1 minute). It should form a "dough" like consistency. (Mine rolled into a ball.)
 2. Optional step: Toast your oats (and almonds if raw) in a 176°C oven for 10-15 minutes or until slightly golden brown. Otherwise, leave them raw - I prefer the toasted flavor.
 3. Place oats, almonds and dates in a large mixing bowl - set aside.

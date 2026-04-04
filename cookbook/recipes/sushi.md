@@ -4,11 +4,11 @@
 
 ### Ingredients
 
-**Sushi rice:**
+#### Sushi rice
 - Sushi rice
 - Sushi vinegar (0.2 l for 1.0 l of rice)
 
-**Filling options:**
+#### Filling options
 - Tuna cubes
 - Salmon
 - Avocado
@@ -18,25 +18,25 @@
 - Green onion
 - Garlic
 
-**For rolling:**
+#### For rolling
 - Nori sheets
 - Black sesame seeds
 
 ### Method
 
-**Sushi rice:**
+#### Sushi rice
 1. Wash sushi rice until water no longer gets milky white.
 2. Let rice soak in water for 30 minutes (1.2 to 1.5 l of water for 1.0 l of rice)
 3. Heat up water and keep lid on the pot. Once bubbles start appearing, turn stove lower and let it simmer. Total cooking time 13 minutes.
 4. Turn off stove and keep lid on pot for another 15 minutes.
 5. Spread rice out over a dish to let it cool down. Mix in sushi vinegar with a rice paddle (0.2 l for 1.0 l of rice). Be careful not to smash/break rice grains.
 
-**Filling:**
+#### Filling
 - Prepare tuna cubes with a mixture of sriracha + sesame oil + green onion
 - Cut salmon and avocado
 - Fry shitake mushrooms in pan with sesame oil and garlic
 
-**Uramaki Rolls:**
+#### Uramaki Rolls
 1. Cover mat in cling wrap
 2. Place half a sheet a nori with the rough side facing up
 3. Spread rice out over sheet. Leave 1 cm of nori visible at the edge closest to you.

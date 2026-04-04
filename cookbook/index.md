@@ -1,0 +1,31 @@
+# Cookbook
+
+## Mains
+- [Butternut squash conchiglioni](recipes/conchiglioni-butternut-sausage.md)
+- [Red pepper fusilloni](recipes/fusilloni-roasted-red-pepper.md)
+- [Garam masala chicken curry](recipes/garam-masala-chicken-curry.md)
+- [Herring poke bowl](recipes/pokebowl-herring.md)
+- [Sushi rolls](recipes/sushi.md)
+- [Couscous salad](recipes/couscous-salad.md)
+
+## Soups
+- [Ajiaco](recipes/ajiaco.md)
+- [Sweet potato soup](recipes/sweet-potato-soup.md)
+- [Tomato soup](recipes/tomato-soup.md)
+- [Zucchini soup](recipes/zucchini-soup.md)
+
+## Dips and Sides
+- [Hummus](recipes/hummus.md)
+- [Muhammara](recipes/muhammara.md)
+- [Mutabal](recipes/mutabal.md)
+- [Pesto](recipes/pesto.md)
+- [Caramelized onions](recipes/caramelized-onions.md)
+
+## Desserts
+- [Natilla](recipes/Natilla.md)
+- [Tiramisu](recipes/tiramisu.md)
+- [Torta Caprese](recipes/torta-caprese.md)
+
+## Breads & Bars
+- [Granola bars](recipes/granola-bars.md)
+- [Sourdough bread](recipes/bread.md)

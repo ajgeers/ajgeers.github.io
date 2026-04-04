@@ -6,14 +6,17 @@ title: Cookbook
 
 ### Mains
 - [Butternut squash conchiglioni](recipes/conchiglioni-butternut-sausage.md)
+- [Roasted cauliflower salad with halloumi and lemon](recipes/cauliflower-halloumi-salad.md)
 - [Red pepper fusilloni](recipes/fusilloni-roasted-red-pepper.md)
 - [Garam masala chicken curry](recipes/garam-masala-chicken-curry.md)
+- [Lasagna](recipes/lasagna.md)
 - [Herring poke bowl](recipes/pokebowl-herring.md)
 - [Sushi rolls](recipes/sushi.md)
 - [Couscous salad](recipes/couscous-salad.md)
 
 ### Soups
 - [Ajiaco](recipes/ajiaco.md)
+- [Salmorejo](recipes/salmorejo.md)
 - [Sweet potato soup](recipes/sweet-potato-soup.md)
 - [Tomato soup](recipes/tomato-soup.md)
 - [Zucchini soup](recipes/zucchini-soup.md)
@@ -23,6 +26,7 @@ title: Cookbook
 - [Muhammara](recipes/muhammara.md)
 - [Mutabal](recipes/mutabal.md)
 - [Pesto](recipes/pesto.md)
+- [Romesco sauce](recipes/romesco.md)
 - [Caramelized onions](recipes/caramelized-onions.md)
 
 ### Desserts

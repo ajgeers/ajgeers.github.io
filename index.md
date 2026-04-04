@@ -6,6 +6,6 @@ After studying Physics at the [University of Amsterdam](https://www.uva.nl), I d
 
 I then joined an Earth Observation startup in Edinburgh, where I led a team of software developers and data scientists. We built solutions that helped our users gain insight from satellite imagery and other geospatial data to monitor and intervene in natural and human-made disasters.
 
-After spending a year traveling through South America and Japan, I returned to the Netherlands and joined VanderSat as a Software Engineer, where I contributed to the development of satellite data products used in agriculture, hydrological modeling,  index-based insurances, and more. Following the acquisition by Planet, I transitioned to the role of Engineering Manager and now lead a team responsible for climate and water solutions.
+After spending a year traveling through South America and Japan, I returned to the Netherlands and joined VanderSat as a Software Engineer, where I contributed to the development of satellite data products used in agriculture, hydrological modeling,  index-based insurances, and more. Following the acquisition by Planet, I transitioned to the role of Engineering Manager and now lead a team responsible for some of the [Planetary Variables](https://docs.planet.com/data/planetary-variables/).
 
 You can reach me by email at <ajgeers@gmail.com>.

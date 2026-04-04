@@ -12,9 +12,11 @@
   </head>
   <body>
     <div class="container-custom px-3 my-5 markdown-body">
+      {% unless page.url contains '/cookbook/' %}
       {% if site.title and site.title != page.title %}
       <h2><a class="link-title" href="{{ "/" | absolute_url }}">{{ site.title }}</a></h2>
       {% endif %}
+      {% endunless %}
 
       {{ content }}
 

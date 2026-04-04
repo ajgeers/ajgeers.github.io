@@ -21,7 +21,7 @@ title: Cookbook
 - [Tomato soup](recipes/tomato-soup.md)
 - [Zucchini soup](recipes/zucchini-soup.md)
 
-### Dips and Sides
+### Dips & Sides
 - [Hummus](recipes/hummus.md)
 - [Muhammara](recipes/muhammara.md)
 - [Mutabal](recipes/mutabal.md)

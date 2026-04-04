@@ -22,7 +22,7 @@
 - [Caramelized onions](recipes/caramelized-onions.md)
 
 ## Desserts
-- [Natilla](recipes/Natilla.md)
+- [Natilla](recipes/natilla.md)
 - [Tiramisu](recipes/tiramisu.md)
 - [Torta Caprese](recipes/torta-caprese.md)
 

@@ -9,7 +9,6 @@
 - 150 g butter
 - powdered sugar
 - 180 g dark chocolate
-- baking paper
 
 ### Instructions
 1. Divide yolk and whites, mix up and stir yolks with sugar for about 5 minutes.

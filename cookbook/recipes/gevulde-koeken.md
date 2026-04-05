@@ -8,12 +8,12 @@ Makes 7 cookies
 
 **Almond filling (spijs):**
 - 60 g almond flour
-- 60 g fine sugar
+- 60 g sugar
 - 1 egg (small amount for binding)
 
 **Dough:**
 - 200 g flour
-- 100 g fine sugar
+- 100 g sugar
 - 125 g butter
 - 1 tsp speculaas spice mix
 - Pinch of salt
@@ -23,7 +23,7 @@ Makes 7 cookies
 - 1 egg, beaten
 
 ### Instructions
-1. Make the almond filling by mixing almond flour and fine sugar. Add a small amount of beaten egg to bind the mixture. Refrigerate while you prepare the dough.
+1. Make the almond filling by mixing almond flour and sugar. Add a small amount of beaten egg to bind the mixture. Refrigerate while you prepare the dough.
 2. Make the dough by combining flour, fine sugar, butter, speculaas spices, and salt. Mix until it comes together.
 3. Assemble the cookies in layers: bottom layer of dough, layer of almond filling, top layer of dough.
 4. Place a whole almond on top of each cookie as decoration.

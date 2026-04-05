@@ -34,6 +34,7 @@ title: Cookbook
 - [Tiramisu](recipes/tiramisu.md)
 - [Torta Caprese](recipes/torta-caprese.md)
 
-### Breads & Bars
+### Baking
+- [Gevulde koeken](recipes/gevulde-koeken.md)
 - [Granola bars](recipes/granola-bars.md)
 - [Sourdough bread](recipes/bread.md)

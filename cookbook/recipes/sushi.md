@@ -44,6 +44,3 @@
 5. Flip nori with rice upside down. Make sure the 1cm edge is still closest to you.
 6. Place filling on sheet at about two-fifths from you
 7. Roll nori with rice over the filling. Lightly press everything together. Tuck in the 1cm nori edge. Continue rolling till the end.
-
-### Source
-Home recipe

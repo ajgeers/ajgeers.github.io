@@ -29,6 +29,3 @@ Makes 7 cookies
 4. Place a whole almond on top of each cookie as decoration.
 5. Brush the cookies with beaten egg.
 6. Bake in a convection oven at 180°C for 15 minutes.
-
-### Source
-Family recipe

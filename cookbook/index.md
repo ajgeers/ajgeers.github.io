@@ -35,6 +35,8 @@ title: Cookbook
 - [Torta Caprese](recipes/torta-caprese.md)
 
 ### Baking
+- [Banana bread](recipes/banana-bread.md)
 - [Gevulde koeken](recipes/gevulde-koeken.md)
 - [Granola bars](recipes/granola-bars.md)
+- [Peanut butter cookies](recipes/peanut-butter-cookies.md)
 - [Sourdough bread](recipes/bread.md)

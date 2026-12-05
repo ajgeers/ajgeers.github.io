@@ -13,6 +13,7 @@ title: Cookbook
 - [Herring poke bowl](recipes/pokebowl-herring.md)
 - [Sushi rolls](recipes/sushi.md)
 - [Couscous salad](recipes/couscous-salad.md)
+- [Thai red curry with tofu](recipes/thai-red-curry-with-tofu.md)
 
 ### Soups
 - [Ajiaco](recipes/ajiaco.md)

@@ -31,4 +31,4 @@
 
 ### Source
 
-Roos from Casagrafia (sent via email to Cata)
+Roos from Casagrafia

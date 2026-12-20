@@ -17,6 +17,7 @@ title: Cookbook
 
 ### Soups
 - [Ajiaco](recipes/ajiaco.md)
+- [Gazpacho](recipes/gazpacho.md)
 - [Salmorejo](recipes/salmorejo.md)
 - [Sweet potato soup](recipes/sweet-potato-soup.md)
 - [Tomato soup](recipes/tomato-soup.md)

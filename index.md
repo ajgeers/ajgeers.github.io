@@ -11,6 +11,6 @@ I’m a senior engineering manager at [Planet](https://www.planet.com), leading 
 I studied physics in [Amsterdam](https://www.uva.nl) and did a PhD in [Barcelona](https://www.upf.edu/en/), modeling blood flow in brain arteries
 ([publications](https://arjangeers.com/publications.html)). From there I moved into Earth observation: first a startup in Edinburgh and then VanderSat in Haarlem, which Planet acquired in 2021.
 
-Away of work, I like bikepacking, taking photos, and making music.
+Away from work, I like bikepacking, taking photos, and making music.
 
 Reach me at [ajgeers@gmail.com](mailto:ajgeers@gmail.com).

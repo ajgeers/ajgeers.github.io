@@ -2,7 +2,7 @@
 title: Personal website
 ---
 
-<img class="profile-photo" src="/assets/images/arjan.jpg" height="333" width="500" alt="Arjan Geers" title="Arjan Geers">
+<img class="profile-photo" src="/assets/images/arjan.jpg" height="333" width="250" alt="Arjan Geers" title="Arjan Geers">
 
 Hi, I’m Arjan.
 
